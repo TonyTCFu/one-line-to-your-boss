@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70/TonyTCFu/one-line-to-your-boss/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70)
 [![reward](https://make.fun/badge/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70/TonyTCFu/one-line-to-your-boss/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70)
 
-Loved watching you present my idea at the all-hands. Next time change the font before putting your name on it — my name was still in the speaker notes.
+Per my last email — the one you reply-all'd 'thoughts?' to at 11:58pm — the answer was paragraph one, bolded, underlined, and in the attachment you asked me to resend.
 
 ## Run it
 
